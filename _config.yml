@@ -28,6 +28,7 @@ url: "" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  rhinopotamus
 bluesky_username: sbagley.bsky.social
 show_excerpts: True
+excerpt_separator: <!--more-->
 
 # Build settings
 # theme: minima 
